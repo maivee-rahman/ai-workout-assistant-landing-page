@@ -22,19 +22,19 @@ The landing page showcases the application's features, interactive screenshots, 
 
 ##  Application Preview
 
-![AI Gym Coach Preview](LandingPage/assets/workout1.webp)
+![AI Gym Coach Preview](ai-workout-landing-page/assets/workout1.webp)
 
 ### Workout Dashboard
 
-![Workout Dashboard](LandingPage/assets/dashboard.webp)
+![Workout Dashboard](ai-workout-landing-page/assets/dashboard.webp)
 
 ### Real-Time Pose Detection
 
-![Pose Detection](LandingPage/assets/workout2.webp)
+![Pose Detection](ai-workout-landing-page/assets/workout2.webp)
 
 ### Workout History
 
-![Workout History](LandingPage/assets/workout_history.webp)
+![Workout History](ai-workout-landing-page/assets/workout_history.webp)
 
 ##  About AI Gym Coach
 
