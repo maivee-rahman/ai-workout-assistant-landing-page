@@ -1,4 +1,4 @@
-# 🏋️ AI Gym Coach — Landing Page
+#  AI Gym Coach — Landing Page
 
 A modern, responsive landing page for AI Gym Coach, an AI-powered workout assistant that uses computer vision and generative AI to provide real-time exercise tracking, posture analysis, and personalized voice feedback.
 
