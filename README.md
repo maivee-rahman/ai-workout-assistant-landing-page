@@ -8,7 +8,7 @@ The landing page showcases the application's features, interactive screenshots, 
 
 - **Live Application:** [AI Gym Coach](https://realtime-ai-workout-assistant.streamlit.app/)
 - **Main Application Repository:** [Real-Time AI Workout Assistant](https://github.com/maivee-rahman/realtime-ai-workout-assistant)
-- **Landing Page Repository:** [AI Workout Assistant Landing Page](https://github.com/maivee-rahman/ai-workout-assistant-landing-page)
+- **Landing Page Website:** [AI Workout Assistant Frontend](https://ai-workout-assistant-landing-page.vercel.app/)
 
 ##  Features
 
