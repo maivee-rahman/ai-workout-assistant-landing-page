@@ -22,19 +22,19 @@ The landing page showcases the application's features, interactive screenshots, 
 
 ##  Application Preview
 
-![AI Gym Coach Preview](ai-workout-landing-page/assets/workout1.webp)
+![AI Gym Coach Preview](C:\Users\maive\Desktop\ai-workout-landing-page\assets\workout1.webp)
 
 ### Workout Dashboard
 
-![Workout Dashboard](ai-workout-landing-page/assets/dashboard.webp)
+![Workout Dashboard](C:\Users\maive\Desktop\ai-workout-landing-page\assets\dashboard.webp)
 
 ### Real-Time Pose Detection
 
-![Pose Detection](ai-workout-landing-page/assets/workout2.webp)
+![Pose Detection](C:\Users\maive\Desktop\ai-workout-landing-page\assets\workout2.webp)
 
 ### Workout History
 
-![Workout History](ai-workout-landing-page/assets/workout_history.webp)
+![Workout History](C:\Users\maive\Desktop\ai-workout-landing-page\assets\workout_history.webp)
 
 ##  About AI Gym Coach
 
